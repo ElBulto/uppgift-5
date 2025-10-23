@@ -1,0 +1,61 @@
+nav {
+    display: flex;
+    background-color: aqua;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 2rem;
+    border-radius: 0.5rem;
+    
+}
+
+div {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.logo {
+    max-width: 100%;
+    width: 5rem;
+}
+
+ul {
+    display: flex;
+    gap:2rem;
+}
+
+h1 {
+   display: flex;
+    justify-content:left;
+   
+}
+
+
+
+section{
+    padding-top: 2rem;
+    padding: 2rem;
+}
+
+article{
+    display: grid;
+    
+
+}
+
+img{
+    max-width: 100%;
+    width: 40rem;
+}
+
+.flexboximgtext{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+   
+}
+
+.flexboxtext{
+    align-items: center;
+
+}
